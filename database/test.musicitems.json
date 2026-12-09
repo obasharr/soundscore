@@ -1,0 +1,108 @@
+[{
+  "_id": {
+    "$oid": "6b15e007ec23dd5758ebc475"
+  },
+  "externalId": "137272602",
+  "type": "album",
+  "__v": 0,
+  "artist": "The Weeknd",
+  "coverArtUrl": "https://cdn-images.dzcdn.net/images/cover/f520bf0be2e3cfc476824e75d20a164a/500x500-000000-80-0-0.jpg",
+  "createdAt": {
+    "$date": "2026-12-06T22:21:59.595Z"
+  },
+  "releaseDate": "2020-03-20",
+  "title": "After Hours",
+  "updatedAt": {
+    "$date": "2026-12-06T22:21:59.595Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b15e404ec23dd5758ebc61c"
+  },
+  "externalId": "908604612",
+  "type": "song",
+  "__v": 0,
+  "artist": "The Weeknd",
+  "coverArtUrl": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/500x500-000000-80-0-0.jpg",
+  "createdAt": {
+    "$date": "2026-12-06T22:39:00.591Z"
+  },
+  "releaseDate": "2020-03-20",
+  "title": "Blinding Lights",
+  "updatedAt": {
+    "$date": "2026-12-06T22:39:00.591Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b16022fec23dd5758ebcec3"
+  },
+  "type": "song",
+  "externalId": "4022917771",
+  "__v": 0,
+  "artist": "Drake",
+  "coverArtUrl": "https://cdn-images.dzcdn.net/images/cover/cccf5e9af10b6aae96f5cdd5a27c2aff/500x500-000000-80-0-0.jpg",
+  "createdAt": {
+    "$date": "2026-12-07T00:47:43.338Z"
+  },
+  "releaseDate": "2026-05-15",
+  "title": "Janice STFU",
+  "updatedAt": {
+    "$date": "2026-12-07T00:47:43.338Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b16024cec23dd5758ebcefd"
+  },
+  "externalId": "983236081",
+  "type": "album",
+  "__v": 0,
+  "artist": "Drake",
+  "coverArtUrl": "https://cdn-images.dzcdn.net/images/cover/cccf5e9af10b6aae96f5cdd5a27c2aff/500x500-000000-80-0-0.jpg",
+  "createdAt": {
+    "$date": "2026-12-07T00:48:12.481Z"
+  },
+  "releaseDate": "2026-05-15",
+  "title": "ICEMAN",
+  "updatedAt": {
+    "$date": "2026-12-07T00:48:12.481Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b160263ec23dd5758ebcf01"
+  },
+  "type": "album",
+  "externalId": "69319552",
+  "__v": 0,
+  "artist": "Drake",
+  "coverArtUrl": "https://cdn-images.dzcdn.net/images/cover/b69d3bcbd130ad4cc9259de543889e30/500x500-000000-80-0-0.jpg",
+  "createdAt": {
+    "$date": "2026-12-07T00:48:34.896Z"
+  },
+  "releaseDate": "2018-06-29",
+  "title": "Scorpion",
+  "updatedAt": {
+    "$date": "2026-12-07T00:48:34.896Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b162fcfec23dd5758ebe3af"
+  },
+  "type": "album",
+  "externalId": "908068642",
+  "__v": 0,
+  "artist": "Don Toliver",
+  "coverArtUrl": "https://cdn-images.dzcdn.net/images/cover/123eb0268dfea84370a28c4a2114dc28/500x500-000000-80-0-0.jpg",
+  "createdAt": {
+    "$date": "2026-12-07T04:02:23.627Z"
+  },
+  "releaseDate": "2026-01-30",
+  "title": "OCTANE",
+  "updatedAt": {
+    "$date": "2026-12-07T04:02:23.627Z"
+  }
+}]
